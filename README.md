@@ -62,6 +62,11 @@ My approach is **experimentation-driven**: I like exploring topics that aren’t
 
 ## 🌐 Collaboration
 
+For this profile repository, use [Discussions](https://github.com/rpothin/rpothin/discussions)
+for ideas and questions and [Issues](https://github.com/rpothin/rpothin/issues)
+for actionable bugs or proposals. See the [contribution guidance](CONTRIBUTING.md),
+[code of conduct](CODE_OF_CONDUCT.md), and [security policy](SECURITY.md).
+
 I’m open for collaboration on:
 
 - 🧩 open-source projects
