@@ -3,11 +3,10 @@
 This repository contains my GitHub profile. Feedback and ideas are welcome:
 
 - Use [Discussions](https://github.com/rpothin/rpothin/discussions) for
-  questions and early-stage ideas. A proposal can become an issue once it is
-  actionable.
-- Use [Issues](https://github.com/rpothin/rpothin/issues) for actionable bugs
-  and proposals. Include enough context to understand the problem or change.
-- Do not open a public issue or discussion for a security vulnerability. Use
+  questions, ideas, feedback, and suggested corrections. Include enough context
+  to understand the problem or change. Issues are not used for this repository;
+  I make any resulting updates through my own pull requests.
+- Do not open a public discussion for a security vulnerability. Use
   the private route in [SECURITY.md](SECURITY.md).
 
 Community implementation pull requests are not invited. I retain implementation
